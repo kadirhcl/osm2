@@ -1,0 +1,5 @@
+{
+  "name": "OSM Betting Hub",
+  "description": "A fun betting panel for Online Soccer Manager (OSM) leagues, allowing friends to place virtual bets on their matches, track statistics, and see a live leaderboard.",
+  "requestFramePermissions": []
+}
